@@ -30,6 +30,12 @@ These are the signs of a HIP install that is missing, older, or made without SWM
 
 Reinstall HIP with **SWMH** and **EMF** both ticked in its installer, enable **HIP - Historical Immersion Project** together with this mod in the launcher, and start a new game. From version 1.7 the game itself tells you, a few days into a campaign, if EMF is not running.
 
+## Leave the game rules alone
+
+The rules screen shown before a new game belongs to HIP, and this mod is built on its default settings. Do not change them unless you are prepared for a broken game. Other settings can upset succession, factions, titles and the events that drive the fall of the West, and the damage only shows some years in.
+
+One rule is ours and safe to change: **Grievance and Dread**.
+
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
