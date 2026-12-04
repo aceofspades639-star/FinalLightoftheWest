@@ -39,7 +39,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_1.7.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_1.7.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_1.8.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_1.7.zip` from the [1.7 release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/tag/v1.7); it has not changed.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -67,7 +67,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Most of what is new in 1.7 has been load-tested and checked by script, and not yet played through.
+- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and not yet played through.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH with EMF). Other HIP combinations are not supported.
