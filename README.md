@@ -12,6 +12,8 @@ This mod stands on the work of two other projects and could not exist without th
 
 All credit for the map, the base mechanics and the original late-antique setting belongs to those teams. Please support their work.
 
+The optional music mod uses music files from **Imperium Universalis**, a mod for Europa Universalis IV, and **Little Dark Age**, a mod for Victoria 2.
+
 
 ## What you need
 
@@ -62,12 +64,27 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Peoples.** A battle tactic for every people, customs as decisions, and sworn bands in place of holy orders.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** Several hundred events raised by the state of the world, each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
-- **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies.
+- **A world that answers.** More than 2,700 written events, most of them raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
+- **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 1.9
+
+- **From the fifth century to the ninth.** Alternate roads for every century, each caused by the world as it stands: the Saxons as masters of Germany, the Alamanni in Gaul in place of the Franks, the Suebi in all Spain, a Gothic realm from Italy to the Ocean, a Parthian restoration under Bahram Chobin, Egypt or Oriens breaking from Constantinople with Persia at the door.
+- **The Caliphate.** It rises with its own title, banner and house, musters its host, and carries its wars in order from Syria to Khorasan. The Prophet is named.
+- **The Great War of Antiquity.** When Rome and Persia fight for a kingdom or an empire the war is marked as the last great one. Attacker and defender each take the strengths of their part, and the loser may make one counterstroke after ten years.
+- **The Isaurians.** The game opens with Zeno in his mountains at war with Basiliscus, and the war is now told: the clans mustered, the hermit down from his pillar, the generals who went over, the wrong road at Nicaea, the sanctuary and the dry cistern. After it come the Isaurian house and its succession, the lords of the Taurus, and the families marched to Thrace.
+- **Odoacer.** The Senate brings the chest with the diadem and asks in what name he will rule. His Roman subjects accept a king who keeps the Roman forms, his crowns pass whole to one heir, and five further roads open to him, Sicily and the banquet at Ravenna among them.
+- **The steppe.** The Rouran keep a standing host, the Türks rise under Bumin with their own banner, the Khazars follow, and the Lombards climb from Herul tributaries to the Danube and the road to Italy.
+- **Migration.** A people that wins its migration war takes the crown of the new land, a seat there, and settles provinces with its own culture and creed. The old country is let go.
+- **Peoples.** Period names in English for 117 peoples, and new peoples born of mixing in Gaul from 600.
+- **Land.** Every province is graded, from the rich land of Egypt and Asia to the marginal north.
+- **Music.** An optional second download.
+- **Checked against themselves.** Every event that raises itself was compared with its own text, and some 220 were given the conditions the text assumes, so that an event no longer speaks of a daughter, a pope or a Gothic king where there is none.
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and not yet played through.
+- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH with EMF). Other HIP combinations are not supported.
