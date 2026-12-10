@@ -46,7 +46,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
 4. Start the game. In the launcher, tick **HIP - Historical Immersion Project** and **Final Light of the West**. Tick **Final Light of the West Music** as well if you want the music. It is optional.
-5. Start a **new game**. Old saves will not work.
+5. Start a **new game**. Saves from versions before 1.9 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
 
@@ -82,7 +82,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Land.** Every province is graded, from the rich land of Egypt and Asia to the marginal north.
 - **Hosts in proportion.** The armies that events raise were measured against what a kingdom of the time can field. Those of alternate history in the West are smaller now, enough to tip a war and not to decide it.
 - **Music.** An optional second download.
-- **Checked against themselves.** Every event that raises itself was compared with its own text, and some 220 were given the conditions the text assumes, so that an event no longer speaks of a daughter, a pope or a Gothic king where there is none.
+- **Checked against themselves.** The events that raise themselves were scanned for texts that name a relative, a throne, a people or a city their conditions do not require. The four hundred or so that were flagged were read, and some 220 were given the conditions the text assumes. An event should now seldom speak of a daughter, a pope or a Gothic king where there is none. Report any that still does.
 
 ## Known limits
 
