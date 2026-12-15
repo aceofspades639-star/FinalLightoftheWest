@@ -41,12 +41,12 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_1.9.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_1.9.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.0.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.0.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
 4. Start the game. In the launcher, tick **HIP - Historical Immersion Project** and **Final Light of the West**. Tick **Final Light of the West Music** as well if you want the music. It is optional.
-5. Start a **new game**. Saves from versions before 1.9 will not work.
+5. Start a **new game**. Saves from versions before 2.0 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
 
@@ -67,6 +67,29 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **A world that answers.** More than 2,700 written events, most of them raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.0
+
+- **The two empires made one.** An emperor who holds both thrones may restore the unity of the empire by decision. He must then choose his city, settle the two senates and find an army for the West. His will decides whether the empire is divided again at his death.
+- **The western emperor.** He settles the command of the army on a barbarian patrician, on a Roman, or on himself, and each choice opens its own chain. Africa, Gaul, Spain and Britain can each be restored as provinces once held for two years.
+- **Who sits the throne.** The events now read the house that rules. One of the seven Parthian houses on the Persian throne may proclaim the Parthian Empire. A stranger in the purple, a barbarian Augustus and a ruler come from Soissons each meet their own difficulties. A king in the palace of the Caesars may ask Constantinople for the ornaments or claim the West.
+- **The Great War won.** A king of kings who holds Antioch, Jerusalem, Alexandria, Asia Minor or Constantinople answers for each of them. An emperor who marches into Iran has the mirror of every step. Armenia, Aksum and the bishop of Rome respond to a Persian conquest. The defender now raises his host on the day the war begins, and the wars these chains declare no longer wait on a truce.
+- **The Sklaveni.** The Slavs beyond the Danube were annexed within a few years in every game. They now have forest and marsh that wear down an invader, four chiefs, a host when attacked and a war leader chosen in danger. They cross the frozen river, take land for the asking, hear the khagan's envoys, and may launch a great raid that reaches Thessalonica.
+- **The Huns after Attila.** Ernakh keeps five thousand horse and an heir, his people are named the Pontic Huns, and a khan who grows strong enough may restore the empire of Attila.
+- **Federates of the two empires.** The Ghassanids stand as federates of the emperor and the Lakhmids of the king of kings from the first months. The Goths of Thrace are bound to Constantinople.
+- **The Franks.** Two kings of one people may now come to terms or to blows, which gives the Franks a road to unity under an idle player or the computer. Childeric's death and Clovis's accession have their own chain. Unite the Franks counts a duchy as held by its title, its seat or any two of its counties. Clovis and Belisarius are Lamp-bright.
+- **Britain and the Balkans.** The English peoples land two thousand men for each war against the Britons until the year 700. The Amal king has wars of destiny for Pannonia, Dalmatia and Upper Moesia until 550, in place of a decision his tide had made pointless.
+- **Names.** The Persian empire is Eranshahr and the empire of Gaul is Galliae. White Huns who take Iran keep their own name and laws.
+- **The crowns of the peoples.** A king of the Goths or the Franks keeps his people's crown as his first title when he creates a kingdom of the land. Nine crowns that the game had destroyed return to their peoples. Defensive pacts are off by default.
+- **Succession.** Inheritance was reviewed people by people, and division among sons stands only where it is attested. Roman offices are reappointed when their holder dies.
+- **Chieftains.** Vassals under a warband or a chieftain are called chieftains in the laws, have their own obligations, and cannot be taxed at the two highest rates.
+- **The awaited.** Men whom history expects, Anastasius among them, were being removed from court by the game before their hour. They are now protected until it comes.
+- **The Weight of Empire.** HIP already cuts the levies of a large realm and lets an emperor's realm decay, so this adds no third penalty. Above about a hundred counties, size raises the Burden of Rule and the arrears each year and feeds HIP's own imperial decay. A great realm that is also unpaid, doubted or decayed may see a far province raise its own ruler or a governor march on the capital.
+- **Arrears that bite.** Pay ten points late now costs morale. At the worst stage the army loses 35% of its morale, three quarters of its reinforcement and 30% of its levies. The vassals think less of their lord for it. Every year at war adds to the debt. Unpaid soldiers desert, loot a town of their own side, send their officers with a list, or find a commander they like better.
+- **Dread and legitimacy.** Dread now rises by the rank of the victim and fades by three a year, so an execution matters and a reign of terror must be kept up. Legitimacy recovers slowly to a middling level and no meter can fall below zero. Each meter announces the stage it enters, and eleven events come by turns to rulers who stand high or low on one.
+- **Events less eager.** About a thousand events fired in the first year their conditions were met. They now roll for it each year, and an event that answers a change in the world waits until that change is a year old. Several events that spoke of a border now require it.
+- **Armies and scenes.** Every army that an event raises arrives in bands across all three flanks, and such armies drift home in peace. Nineteen base decisions, feasts and hunts among them, have their own scenes. Decisions on cooldown leave the list until they can be taken again.
+- **Faster.** Some 2,800 yearly checks are now skipped before the game weighs them, and the rest test their cheapest condition first.
 
 ## New in 1.9
 
@@ -124,7 +147,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not.
+- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not. What is new in 2.0 has been load-tested and checked by script, and none of it has yet been played through.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH with EMF). Other HIP combinations are not supported.
