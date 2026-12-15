@@ -89,6 +89,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Dread and legitimacy.** Dread now rises by the rank of the victim and fades by three a year, so an execution matters and a reign of terror must be kept up. Legitimacy recovers slowly to a middling level and no meter can fall below zero. Each meter announces the stage it enters, and eleven events come by turns to rulers who stand high or low on one.
 - **Events less eager.** About a thousand events fired in the first year their conditions were met. They now roll for it each year, and an event that answers a change in the world waits until that change is a year old. Several events that spoke of a border now require it.
 - **Armies and scenes.** Every army that an event raises arrives in bands across all three flanks, and such armies drift home in peace. Nineteen base decisions, feasts and hunts among them, have their own scenes. Decisions on cooldown leave the list until they can be taken again.
+- **Land held through your men.** Several hundred tests for land held by a ruler or one of his vassals counted only what he held himself. They now count both, so events and decisions open for a king who rules through his dukes, Unite the Franks among them. The federates of an empire also follow the throne when it changes hands.
 - **Faster.** Some 2,800 yearly checks are now skipped before the game weighs them, and the rest test their cheapest condition first.
 
 ## New in 1.9
