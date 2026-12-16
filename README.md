@@ -62,11 +62,30 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
   - *The north and the steppe:* Clientship Kingship, Forest Chieftaincy, Steppe Khaganate.
 - **Faiths.** Thirty faiths with their own rules, holy sites and events, including the Samaritans and the old religions of the Basques, the Circassians and the Horn of Africa.
 - **Peoples.** A battle tactic for every people, customs as decisions, and sworn bands in place of holy orders.
+- **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 2,700 written events, most of them raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 2,800 written events, most of them raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## Added to 2.0 on 16 December
+
+Start a new game for these.
+
+- **Theodoric and the West.** If Ravenna never falls, the king of the Ostrogoths may offer his army to the western emperor and serve him as master of soldiers. He may winter in Italy, keep a Gothic guard and the Roman schools, lay his command down, or name his terms when that emperor dies. None of this opens until the revolt of the federates is settled.
+- **The court that lived, and its neighbours.** A western court that survives has a chain of its own. So have Nepos at Salona, the Burgundians, the Goths of Toulouse, and the Gepid and Rugian kings on the Danube, each with decisions.
+- **Odoacer.** When these chains first came out, the Goths could be called to the emperor's aid while Odoacer's war was still being fought. The West survived in game after game. That is mended. The emperor's court now grants the federates their third far less often. From 478, where neither side is played by a human and the emperor is the weaker, the army settles the war.
+- **Every crown can be reached.** The realms that events found were checked one by one. A khagan may now found Great Bulgaria, and a king may be crowned in Kinda. An offer once refused comes again to a later ruler, and an heir may finish the crown his father began. A human ruler of a people is asked before its other lords. The Avar Khaganate forms where it failed to before, and the Caliphate rises even when a human holds Mecca or Medina.
+- **Iran beyond the king of kings.** Forty events and nine decisions. The great houses under the shah have theirs, and so have the Sogdian cities, the White Huns, Daylam and Chorasmia. The Christians of the Two Rivers and the queens of the anarchy have the rest.
+- **Egypt for the men who govern it.** Forty events and eleven decisions for the prefect, the dukes and the Coptic counts. They cover the corn fleet, a low Nile, the two patriarchs, the great estates, the cataract and Alexandria.
+- **Arabia before the Prophet.** Forty events and nine decisions. They are for the keepers of the House at Mecca, Yathrib, the kings of Hira and the phylarchs. The tribes in their feuds, Yemen and the pearl coast have theirs. A Christian king of Yemen may build his great church and march north with an elephant.
+- **Aksum, Nubia and the Red Sea.** Forty events and eleven decisions for the kings of Aksum, the kingdoms of the Nile, the Blemmyes and the incense ports. A Blemmye raid on the valley is now felt in Egypt.
+- **The crowns of the islands.** Forty events and thirteen decisions for the English, the Britons, the Irish and the Picts.
+- **Nine new crowns.** The Kingdom of Egypt, Nubia united, Aksum and Himyar, Wessex, Mercia, Northumbria, East Anglia, Ireland and Brittany are made by decision once their land is held. A prefect of the Egyptian creed may close the harbour of Alexandria to the emperor. A free ruler of Egypt may be crowned at Saint Mark's under a banner of his own.
+- **The Goths.** The Balts hold the Visigothic kingdom by inheritance, and another house on that throne is chosen by election. The name chosen for the Gothic empire, Romania or both names together, now shows on the map.
+- **Wits and minds.** The ranks of wits and the casts of mind give more than they did. A sixth rank, Sun-bright, stands above Lamp-bright, and all thirteen have new icons.
+- **Retinues and tactics.** Sogdians, Bactrians, Saka and Chorasmians have retinues of their own. Bedouin, Yemenis, Assyrians, Romano-Britons, Cumbrians, Old Saxons, Angles and Jutes have tactics of their own.
 
 ## New in 2.0
 
@@ -149,7 +168,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not. What is new in 2.0 has been load-tested and checked by script, and none of it has yet been played through.
+- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not. What is new in 2.0 has been load-tested and checked by script, and none of it has yet been played through. The same holds for what was added on 16 December.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH with EMF). Other HIP combinations are not supported.
