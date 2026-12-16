@@ -65,9 +65,23 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 2,800 written events, most of them raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 4,800 written events and 1,800 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## Added to 2.0 in the second update of 16 December
+
+Start a new game for these.
+
+- **Ruler to ruler.** Thirty-one acts are taken on another ruler by a right click on his portrait: a hostage demanded or given, a subsidy, tribute, the insignia of rule, a rank asked of the emperor, a godfather at the font, federates hired for one war, a fugitive demanded, an oath over relics, judges of the border and more. The other ruler is asked and may refuse, and what was paid in advance comes back with a refusal. A hostage goes home at sixteen with what a foreign court taught him. If war comes first, the holder decides.
+- **Acts upon a place.** Twenty-eight acts are taken on one holding of your own, or of one of your lords, in the province view. A place may have its taxes remitted, its baths reopened, a ditch dug round it, veterans settled on it or the winter court kept in it. Each leaves a named mark on the province for a term of years.
+- **The successors of a khagan.** A steppe empire rests on one man, and he can read on himself what will become of it. With a grown heir of his house whom the tribes accept, it passes whole. If he divided the tents in his lifetime, his kin part without a quarrel. Otherwise his kinsmen ride off with their hordes and may claim his name, his subject peoples stop their tribute, and his neighbours choose how to meet a divided steppe.
+- **Travellers.** Eight people of the age come to a court when something in the world sends them: a sailor home from India, pilgrim monks from Ireland, a Greek physician in exile, a holy fool, a hunted bishop, senators fled from a war in Italy, a Roman builder among the steppe peoples and a pilgrim from beyond the sands.
+- **What a ruler builds stays built.** Fifty-three works that decisions raise now leave a lasting mark on the province, and seven leave an artifact.
+- **More decisions.** The count stands at 1,807. The newer ones are drawn from the law codes of the Romans, the Germanic peoples, Ireland, Wales, Persia and India, from the canons of the councils, monastic rules, farm books and handbooks of war, and from the customs of peoples who had none of their own before.
+- **Drawers.** The list of decisions keeps the acts of your faith, your people, your form of rule and your character in four drawers that open and shut.
+- **Pictures.** Events draw on seventy-two pictures, each from a work made between the third and the seventh century and each in the public domain. They are listed in `ART_CREDITS.txt`. An event now keeps the picture that suits its scene.
+- **Fixed.** A hundred and twenty-six decisions showed a modifier's name and description in the list. The chain that follows the northern sail could not begin.
 
 ## Added to 2.0 on 16 December
 
