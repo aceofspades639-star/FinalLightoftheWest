@@ -73,6 +73,8 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 - **Fixed: a crash beside CPRplus.** If the Historical Immersion Project was installed with its CPRplus portraits, the game stopped before the main menu. CPRplus defines HIP's cultures a second time, and eight of them stand in another culture group in this mod. The mod now keeps that second list from being read. The fault was reproduced and the cure load-tested, but not on a Mac and not against a full CPRplus install, so reports are welcome. With CPRplus, each people keeps the look this mod gives it.
 - **Odoacer after Ravenna.** Under the AI he took the purple in one game in five. It is now about one in twenty, and he becomes king of Italy otherwise, as he did. A player who is Odoacer still has all three answers.
+- **Fixed: a king pressing a vassal's claim.** A king could not send a war for a vassal who was a senator or a churchman. The rule that such men make no foreign wars was read against the vassal and not against the king who declared the war.
+- **Governors and their vassals' claims.** A governor who may not make war abroad on his own account can no longer do it by pressing a vassal's claim. That casus belli is not offered to him, and his master must declare the war.
 
 ## Added to 2.0 in the fourth update of 16 December
 
