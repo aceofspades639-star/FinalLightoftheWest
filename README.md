@@ -76,6 +76,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Fixed: a king pressing a vassal's claim.** A king could not send a war for a vassal who was a senator or a churchman. The rule that such men make no foreign wars was read against the vassal and not against the king who declared the war.
 - **Governors and their vassals' claims.** A governor who may not make war abroad on his own account can no longer do it by pressing a vassal's claim. That casus belli is not offered to him, and his master must declare the war.
 - **The Weight of Empire, reckoned anew.** It had counted counties alone and began at a hundred, so a realm strung from Spain to Illyricum weighed nothing. It now counts one for every 25 counties, one for every 10 that lie far from the capital, and one for every 25 peopled by others than the ruler's own, with steps at a count of 3, 5, 7, 9 and 11. The Roman imperial government bears three times as much before it strains, and the Persian twice. The tooltip shows every number. A game in progress is measured again on the next 1 January.
+- **Past the fifth step.** A realm far beyond the top of the scale paid no more than one just over it. Past a count of 11 the yearly cost now grows by one for every 4 more, to eight at most. Past 17 a far province may break away once in five years, and past 25 once in three, where it had been ten. From a count of 22, size alone is enough for it. The Roman state bears three times these counts and the Persian twice.
 
 ## Added to 2.0 in the fourth update of 16 December
 
