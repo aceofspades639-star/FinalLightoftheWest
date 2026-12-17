@@ -65,9 +65,18 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 4,800 written events and 1,800 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 4,900 written events and 1,800 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## Added to 2.0 in the third update of 16 December
+
+Start a new game for these.
+
+- **Choices that are heard elsewhere.** Eighty-seven events answer a choice made in another realm. If the emperor lets the Long Wall lie, raiders beyond the Danube may burn his suburbs. If Italy leaves the Alpine walls unmanned, the peoples to the north may test the passes. If the Franks chain their river, the sea kings may turn west, and the kings of the islands see strange sails. A hostage raised abroad comes to his throne with what he learned there, a tributary may stop his carts while his master is at war, and hired federates may ask for land when the war ends.
+- **The thin lands.** Forty-four events and twenty-two decisions for peoples who had little of their own: the Balts of the amber shore, the Finnic and Ugric peoples of the forest, the far-side ports of the Horn, the Blemmyes of the eastern desert, Wagadu, and the peoples of the Oka. They are drawn from Tacitus, Jordanes, Procopius, Pliny, the Periplus of the Erythraean Sea, Cosmas, al-Bakri and the finds.
+- **Pictures.** Twenty more, ninety-two in all, each of a work made between the third and the seventh century and each in the public domain. Five are shown through engravings of 1641 and 1872. An event in India, the North, the steppe or Aksum now shows a picture made in that land where one exists. All are listed in `ART_CREDITS.txt`.
+- **More decisions.** The count stands at 1,829.
 
 ## Added to 2.0 in the second update of 16 December
 
