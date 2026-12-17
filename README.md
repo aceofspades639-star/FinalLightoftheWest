@@ -18,7 +18,7 @@ The optional music mod uses music files from **Imperium Universalis**, a mod for
 ## What you need
 
 - Crusader Kings II, version 3.3.5.1.
-- The Historical Immersion Project, the Frosty3 release of 10 July 2020, installed with **SWMH** and **EMF** selected. HIP is not included in this download. Get it from the link above. HIP's CPRplus portraits may be installed as well, from the build of 17 December on.
+- The Historical Immersion Project, the Frosty3 release of 10 July 2020, installed with **SWMH**, **EMF** and **ARKO Armoiries** selected. ARKO Armoiries is selected by default. HIP is not included in this download. Get it from the link above. HIP's CPRplus portraits may be installed as well, from the build of 17 December on.
 - **Expansions.** Built and tested with all expansions. It runs without them, but several features need their expansion: nomads need Horse Lords, playable pagans need The Old Gods or Holy Fury, societies need Monks and Mystics, councils need Conclave, China needs Jade Dragon.
 
 ## If something is badly wrong, check HIP first
@@ -65,7 +65,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 4,900 written events and 1,800 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 5,100 written events and 1,800 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
@@ -85,6 +85,11 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Twelve frailties of body and mind.** Six are born and run in families: Falling Sickness, Bleeder, Moon-pale, Dim-sighted, Beset by Tics and Of Two Seasons. Six are made by a life: Lover of Self, Battle-haunted, Poppy-bound, Head-struck, Guarded Heart and Scrupulous. Each of the made ones names its cause, and its cure where there is one. Seventeen events come with them.
 - **Man of Destiny.** The trait has a new description, and the two texts that recite it follow.
 - **Fixed: concubines taken by decision.** A concubine taken by the mod's decision did not receive the title the game gives one. She now does, and those already taken receive it within the year.
+- **The field of battle.** Every battle now weighs its two commanders: skill at arms, the other four skills, the ground and who knows it, and each man's own nature. The better commander has an edge for that battle, and a human ruler is told the tally when the armies meet. With a wide gap, on ground that suits the stronger, an army may be destroyed in one of ten ways, among them the ambush in the pass, the feigned flight and the stopped wells. The beaten commander chooses to fight on, yield or ride away, and every answer shows his odds of death and capture.
+- **Moments of battle.** Ninety-nine of them, each drawn from a battle or a handbook of the age. A commander meets one in about a battle in four, chosen by his nature, his skills, the ground and what is known of the enemy. The brave stand in the front rank as Teia did, the rash ride after a feigned flight as Peroz did, and the craven have a horse held ready as Gelimer had.
+- **Habits.** A ruler's deeds now change his character. 495 answers are marked as deeds of mercy or cruelty, an open hand or greed, courage or flight, truth or deceit, piety or pride. Three deeds of one kind give the trait and drive out its opposite, and a deed of the other kind undoes one. Each habit stands on the ruler with its count.
+- **Banners under pagan rulers.** The game drew a generated coat for any title held by a pagan, so Francia under Clovis showed a star in place of its axe. The mod's 26 realms now keep their own banners. This needs HIP's ARKO Armoiries module, which HIP's installer selects by default and which is now required.
+- **Buildings and technology.** Lords run by the computer now build in wartime, if they have gold in hand and their capital is not besieged. Technology spreads twice as fast. In a new game each kingdom starts at a level set for 476, with the Roman East, Egypt and Mesopotamia highest and the lands beyond the frontier lowest.
 
 ## Added to 2.0 in the fourth update of 16 December
 
