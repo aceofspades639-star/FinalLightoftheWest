@@ -69,6 +69,12 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
+## Added to 2.0 in the fourth update of 16 December
+
+- **Fixed: concubines.** The decision to take a mistress made a lover, so the concubine section of an Arian king stayed empty. A ruler whose faith or form of rule allows a concubine now has **Take a Concubine** in its place. If he already keeps a mistress from the old decision, taking it once acknowledges her as his concubine. A game in progress should pick this up without a restart.
+- **Decisions move the factions.** The Historical Immersion Project keeps four factions among a ruler's vassals: Court, Prosperity, Glory and Tradition. Of the decisions a ruler takes for himself, 556 now please or anger one of them by what the act does, and the tooltip says so before the choice is made. Piety gained pleases Tradition, prestige gained pleases Glory, a lighter burden or a higher tax pleases Prosperity, and legitimacy pleases Court. Dread, arrears of pay, a heavier burden and prestige or piety thrown away anger them.
+- **Household scenes.** The three scenes of the king's household show a court or a bishop, where one had shown an execution.
+
 ## Added to 2.0 in the third update of 16 December
 
 Start a new game for these.
