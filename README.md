@@ -23,14 +23,15 @@ The optional music mod uses music files from **Imperium Universalis**, a mod for
 
 ## If something is badly wrong, check HIP first
 
-These are the signs of a HIP install that is missing, older, or made without SWMH or EMF:
+These are the signs of a HIP install that is missing, older, or made without SWMH, EMF or ARKO Armoiries:
 
 - You cannot appoint councillors, commanders or a court physician.
 - Casus belli are missing or behave strangely.
 - The map does not match the screenshots, or provinces carry medieval names.
+- Coats of arms are black. This one means ARKO Armoiries is missing: the file `version.txt` in the `Historical_Immersion_Project` folder lists the modules that were installed.
 - Titles pass to the wrong heirs.
 
-Reinstall HIP with **SWMH** and **EMF** both ticked in its installer, enable **HIP - Historical Immersion Project** together with this mod in the launcher, and start a new game. From version 1.7 the game itself tells you, a few days into a campaign, if EMF is not running.
+Reinstall HIP with **SWMH**, **EMF** and **ARKO Armoiries** ticked in its installer, enable **HIP - Historical Immersion Project** together with this mod in the launcher, and start a new game. From version 1.7 the game itself tells you, a few days into a campaign, if EMF is not running.
 
 ## Leave the game rules alone
 
@@ -71,7 +72,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 ## Added to 2.0 on 17 December
 
-- **Fixed: a crash beside CPRplus.** If the Historical Immersion Project was installed with its CPRplus portraits, the game stopped before the main menu. CPRplus defines HIP's cultures a second time, and eight of them stand in another culture group in this mod. The mod now keeps that second list from being read. The fault was reproduced and the cure load-tested, but not on a Mac and not against a full CPRplus install, so reports are welcome. With CPRplus, each people keeps the look this mod gives it.
+- **Fixed: a crash beside CPRplus.** If the Historical Immersion Project was installed with its CPRplus portraits, the game stopped before the main menu. CPRplus defines HIP's cultures a second time, and eight of them stand in another culture group in this mod. The mod now keeps that second list from being read. The fault was reproduced and the cure load-tested, but not on a Mac and not against a full CPRplus install. A player has since reported the start-up crash fixed. With CPRplus, each people keeps the look this mod gives it.
 - **Odoacer after Ravenna.** Under the AI he took the purple in one game in five. It is now about one in twenty, and he becomes king of Italy otherwise, as he did. A player who is Odoacer still has all three answers.
 - **Fixed: a king pressing a vassal's claim.** A king could not send a war for a vassal who was a senator or a churchman. The rule that such men make no foreign wars was read against the vassal and not against the king who declared the war.
 - **Governors and their vassals' claims.** A governor who may not make war abroad on his own account can no longer do it by pressing a vassal's claim. That casus belli is not offered to him, and his master must declare the war.
