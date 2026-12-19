@@ -274,5 +274,6 @@ Start a new game for these.
 - Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not. What is new in 2.0 has been load-tested and checked by script, and none of it has yet been played through. The same holds for what was added on 16 December.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
-- The mod is built with one HIP setup (SWMH with EMF). Other HIP combinations are not supported.
+- The mod is built with one HIP setup (SWMH, EMF and ARKO Armoiries). Other HIP combinations are not supported.
 - With CPRplus, each people keeps the look this mod gives it, not the one CPRplus would choose.
+- A great ruler's modifier icons overlap in the game's one short row. Each can still be read under the cursor.
