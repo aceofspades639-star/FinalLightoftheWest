@@ -74,6 +74,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **Every banner of the mod holds under a pagan.** A title with one of the mod's own banners keeps it under a pagan holder. This covers 259 duchies, kingdoms and empires, the Western Empire among them, with the Eastern and the united Roman Empire. Before, only 26 were covered, and an emperor who turned Hellenic lost his banner. In a game already running the banner is drawn again at the ruler's next yearly pulse.
 - **Imperial Service.** The emperor's officers have a form of rule of their own, with its own seal. The emperor keeps the imperial form, and only he revokes a ducal or royal title freely. A federate king under an emperor keeps his people's form.
 - **A governor's year.** Fees, assizes, arrears and the public post are an officer's to decide. His conduct leaves marks that bring the palace's agent, or his province's sealed praise or complaint. The emperor answers each, with a higher rank, a fine or charges.
 - **Hailed by unpaid men.** While an emperor's army is mutinous a commander may be raised on a shield. He refuses, waits for the pay, or keeps the neck ring on and claims the throne. One hailing closes the door on others for five years.
