@@ -66,7 +66,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 5,370 written events and 1,870 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 5,380 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
@@ -74,6 +74,8 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **The font.** The base game's request for a mass conversion is closed. A pagan king may ask a Christian king or emperor to stand sponsor at his baptism, and the sponsor comes, sends a bishop or refuses. The king's capital and household are baptised with him. His people follow by years, through his own acts.
+- **An emperor at the church door.** A pagan emperor of the Romans with a Christian capital may be reconciled with the bishops. He does public penance, is received quietly, or turns away.
 - **Every banner of the mod holds under a pagan.** A title with one of the mod's own banners keeps it under a pagan holder. This covers 259 duchies, kingdoms and empires, the Western Empire among them, with the Eastern and the united Roman Empire. Before, only 26 were covered, and an emperor who turned Hellenic lost his banner. In a game already running the banner is drawn again at the ruler's next yearly pulse.
 - **Imperial Service.** The emperor's officers have a form of rule of their own, with its own seal. The emperor keeps the imperial form, and only he revokes a ducal or royal title freely. A federate king under an emperor keeps his people's form.
 - **A governor's year.** Fees, assizes, arrears and the public post are an officer's to decide. His conduct leaves marks that bring the palace's agent, or his province's sealed praise or complaint. The emperor answers each, with a higher rank, a fine or charges.
