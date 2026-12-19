@@ -74,6 +74,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **The besieger's edge counts for more.** A besieger who has the better of the place now works 25% or 50% faster, and one who has the worse 20% or 35% slower. A moment that speeds or slows the works is worth a fifth, where it was a tenth. What a siege takes in men and morale is unchanged.
 - **The better general beats greater numbers.** A commander's edge over his enemy is now +25%, +50% or +100% damage and defence, where it was 10, 20 and 30. The daily moments of a battle reach 50% either way. At the top step the better general can beat about twice his numbers. It cuts both ways, and the figures are shown when the battle opens.
 - **Legitimacy no longer falls to nothing.** A decision that gives Legitimacy no longer reads or sets it to 0. Every independent ruler above a count has his starting figure from the first day, and a child ruler has the meter too. A debt laid on a new ruler before his first reckoning is kept. The same stray line is gone from the meters of pay, Dread and Burden.
 - **The father takes the purple, and the player goes with it.** When Romulus gives the purple to his father, the player now plays on as Orestes. Before this the hand-over stripped the boy of every county and ended the game. Every title passes to the father, the Regalia of the West with them, and Romulus stays at court as Despot.
