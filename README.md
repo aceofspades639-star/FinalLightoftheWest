@@ -74,6 +74,9 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **A faction's mood reaches the whole faction.** HIP gave the mood to a faction's leader and never to his backers. Every backer now takes the same mark, for the mod's decisions and for HIP's own acts.
+- **No private war between a master's officers.** An officer of an emperor, of a Roman general or of a Gothic or Vandal king makes no war on a fellow subject. A private war already running is ended, and a rising against his own lord stays open.
+- **The crowns follow the purple.** The empire and the kingdoms an emperor held each ran an election of their own, and could choose different men. A crown in an emperor's hand now passes with the empire, and so do West and East under a united emperor.
 - **Imperial Decay answers to the mod.** HIP's Imperial Decay now moves with the mod's own wars, and every five years with Legitimacy, the army's pay and the Burden of Rule. Decay of 40 or more costs Legitimacy each year. Its description lists every cause and cure with its number. A fallen empire restored takes up its old decay less 10. The united Roman Empire stands once made, and only the mod's two decisions make it.
 - **Plain words where script showed.** About 450 answers and decisions printed a raw line for a change to Dread, Legitimacy or the Burden of Rule. Each now reads as the others do. Seventeen decisions that could stand grey with no reason shown now say what they wait for. In four exchanges the ruler who asked now hears the answer that cost him. A new ruler carries the Weight of Empire from his first week.
 - **History put right.** Romulus is ten at the start. Ninety-nine dates and ties in the family trees are corrected, among them parents younger than their children and weddings held before a birth. Nobody alive in 476 was moved but one courtier. These changes show in a new game.
