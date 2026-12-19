@@ -56,7 +56,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **The world of 476.** Rulers, realms, cultures and faiths across the whole map, with period names for places, realms and families.
 - **The fall of the West.** The federates' demand, Odoacer, Nepos in Dalmatia, and a moment of destiny for some twenty rulers and peoples, with wars of reconquest and migration.
 - **Governments and laws.** Twenty-three new forms of rule beside the Roman imperial government, each with its own laws, obligations and ways of paying an army:
-  - *The Roman world:* Military Command, Senatorial Lordship, Episcopal Lordship, Successor Kingship.
+  - *The Roman world:* Imperial Service, Military Command, Senatorial Lordship, Episcopal Lordship, Successor Kingship.
   - *The barbarian kingdoms:* Dual Kingdom, War-band Kingship, Patrimonial Kingdom, Ducal Kingdom, Conciliar Kingdom.
   - *Persia, Armenia and the East:* Eranshahr, Nakharar Principality, Tributary Overlordship, Mountain Kingdom, Oasis Kingdom.
   - *Arabia and Africa:* Phylarchate, Sanctuary City, Clan Confederacy, Rule of the Amghar, Kingship of the Kaya Maghan.
