@@ -74,6 +74,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **Both thrones under one purple.** An emperor who restores the empire now takes up whichever throne stands empty, East or West. The news that the City has fallen no longer goes round while one emperor rules all the Romans. The Great War of Antiquity and all else written for the eastern throne pass to him.
 - **The outmatched commander pays.** At a gap of 5, 10 and 15 against him his men's morale is 25, 50 and 75% easier to break. They also strike and stand 10, 20 and 30% worse. The better man's edge is unchanged, and the tally is told as the armies meet.
 - **One emperor, two thrones.** An emperor of the Romans who wins the other throne may hold West and East together. He is no longer made to give one up before he restores the empire. HIP's Roman Renaissance is closed, since the Romans of 476 are Romans already.
 - **Plain conditions.** Sixty-two conditions on decisions, such as a living son or a shared border, now read as one plain sentence each. The act once named Ask Protection for My Faith is now Ask Freedom of Worship in His Realm. Its tooltip says that it binds the asker to nothing.
