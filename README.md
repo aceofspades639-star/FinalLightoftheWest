@@ -74,6 +74,8 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **One emperor, two thrones.** An emperor of the Romans who wins the other throne may hold West and East together. He is no longer made to give one up before he restores the empire. HIP's Roman Renaissance is closed, since the Romans of 476 are Romans already.
+- **Plain conditions.** Sixty-two conditions on decisions, such as a living son or a shared border, now read as one plain sentence each. The act once named Ask Protection for My Faith is now Ask Freedom of Worship in His Realm. Its tooltip says that it binds the asker to nothing.
 - **The font.** The base game's request for a mass conversion is closed. A pagan king may ask a Christian king or emperor to stand sponsor at his baptism, and the sponsor comes, sends a bishop or refuses. The king's capital and household are baptised with him. His people follow by years, through his own acts.
 - **An emperor at the church door.** A pagan emperor of the Romans with a Christian capital may be reconciled with the bishops. He does public penance, is received quietly, or turns away.
 - **Every banner of the mod holds under a pagan.** A title with one of the mod's own banners keeps it under a pagan holder. This covers 259 duchies, kingdoms and empires, the Western Empire among them, with the Eastern and the united Roman Empire. Before, only 26 were covered, and an emperor who turned Hellenic lost his banner. In a game already running the banner is drawn again at the ruler's next yearly pulse.
