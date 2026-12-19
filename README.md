@@ -276,4 +276,4 @@ Start a new game for these.
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH, EMF and ARKO Armoiries). Other HIP combinations are not supported.
 - With CPRplus, each people keeps the look this mod gives it, not the one CPRplus would choose.
-- A great ruler's modifier icons overlap in the game's one short row. Each can still be read under the cursor.
+- A ruler's modifier icons overlap in the game's one short row. Each can still be read under the cursor.
