@@ -55,7 +55,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 - **The world of 476.** Rulers, realms, cultures and faiths across the whole map, with period names for places, realms and families.
 - **The fall of the West.** The federates' demand, Odoacer, Nepos in Dalmatia, and a moment of destiny for some twenty rulers and peoples, with wars of reconquest and migration.
-- **Governments and laws.** Twenty-two new forms of rule beside the Roman imperial government, each with its own laws, obligations and ways of paying an army:
+- **Governments and laws.** Twenty-three new forms of rule beside the Roman imperial government, each with its own laws, obligations and ways of paying an army:
   - *The Roman world:* Military Command, Senatorial Lordship, Episcopal Lordship, Successor Kingship.
   - *The barbarian kingdoms:* Dual Kingdom, War-band Kingship, Patrimonial Kingdom, Ducal Kingdom, Conciliar Kingdom.
   - *Persia, Armenia and the East:* Eranshahr, Nakharar Principality, Tributary Overlordship, Mountain Kingdom, Oasis Kingdom.
@@ -66,7 +66,7 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 5,310 written events and 1,870 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 5,370 written events and 1,870 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
@@ -74,6 +74,9 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
+- **Imperial Service.** The emperor's officers have a form of rule of their own, with its own seal. The emperor keeps the imperial form, and only he revokes a ducal or royal title freely. A federate king under an emperor keeps his people's form.
+- **A governor's year.** Fees, assizes, arrears and the public post are an officer's to decide. His conduct leaves marks that bring the palace's agent, or his province's sealed praise or complaint. The emperor answers each, with a higher rank, a fine or charges.
+- **Hailed by unpaid men.** While an emperor's army is mutinous a commander may be raised on a shield. He refuses, waits for the pay, or keeps the neck ring on and claims the throne. One hailing closes the door on others for five years.
 - **A faction's mood reaches the whole faction.** HIP gave the mood to a faction's leader and never to his backers. Every backer now takes the same mark, for the mod's decisions and for HIP's own acts.
 - **No private war between a master's officers.** An officer of an emperor, of a Roman general or of a Gothic or Vandal king makes no war on a fellow subject. A private war already running is ended, and a rising against his own lord stays open.
 - **The crowns follow the purple.** The empire and the kingdoms an emperor held each ran an election of their own, and could choose different men. A crown in an emperor's hand now passes with the empire, and so do West and East under a united emperor.
