@@ -66,9 +66,22 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 5,380 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 5,400 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## Added to 2.0 on 22 December
+
+A game in progress takes all of these.
+
+- **Commanders decide battles.** The better commander's edge is four times what it was. At a gap of 5, 10 and 15 his men gain 100, 200 and 400% in damage and defence, and half as much in morale attack. The outmatched man's troops are 40, 60 and 75% easier to break, and hit 25, 50 and 75% less hard. The good moments of a battle are four times stronger as well, and the bad ones about twice as bad.
+- **Fear and disorder together.** An army that is both shaken and in disorder now breaks. Either one is enough to break the army of a commander who is outmatched by 10 or more.
+- **The marshal's siege.** When a lord stays at home, his marshal answers for the siege. His skill is weighed against the place, and he makes the choices. A lord who leads in person answers for it himself, and so does a player who is the marshal or commands on the spot. The lord hears by letter whether a fallen town was sacked, spared or ransomed, and the gold is his.
+- **Deeds that are already a name.** A ruler who has the trait earns no further deeds toward it. A deed can still undo one of the opposite kind.
+- **Where the emperor lives.** HIP's decision to move the capital to Rome is closed. An emperor of the whole empire may choose his seat from as many as ten cities, among them Rome, Constantinople, Ravenna, Antioch and Carthage. It costs 400 gold and adds 5 to the Burden of Rule, and it may be done once in ten years.
+- **The whole purple passes.** A claimant who won the united empire received the title alone, and the old emperor kept both thrones and every vassal. The thrones, the crowns and the vassals now go to the new emperor, and the old one becomes his subject. An emperor who holds Rome or Constantinople no longer loses the title because his realm is small.
+- **Marching on a breakaway governor.** The choice to march on him now begins a war to bring the province back. Before this it gave the army and no war.
+- **A stranger in the market.** The base game's preacher at a pagan court has given way to an event of the mod's own for a ruler who is played. He may be heard, sent home, jailed, or set to argue with the priests before the court.
 
 ## Added to 2.0 on 18 December
 
