@@ -78,6 +78,15 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 
 Version 2.1 gathers everything that was added to 2.0 from 16 to 22 December. It is listed below by day.
 
+## Added to 2.1 on 23 December
+
+Nothing in play is meant to change. A game in progress goes on as before.
+
+- **A third of the download.** The mod is now 61 MB to download instead of 182. The loading screens were stored without compression and took more room than all the rest of the mod together. The paintings are the same.
+- **Decisions.** Some 1,750 decisions now ask their cheapest question first, so the game stops sooner when a decision is closed to a ruler. Eleven that the AI could never take are no longer read for it.
+- **The war of destiny.** The game used to weigh this war for nearly every pair of rulers. It now asks first whether the attacker has any right to such a war, and goes no further if there is none.
+- **Tidying.** Conditions that stood twice in the same place are gone, and so is one event that could never come up.
+
 ## Added to 2.1 on 22 December
 
 A game in progress takes all of this. The weighing of 628 is left out of a game that has already seen the caliphate.
