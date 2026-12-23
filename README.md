@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.0.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.0.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.1.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.1.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -50,6 +50,10 @@ One rule is ours and safe to change: **Grievance and Dread**.
 5. Start a **new game**. Saves from versions before 2.0 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
+
+## If it seems to freeze
+
+Loading takes a minute or two, and longer when other programs are busy. Windows may say that the game is not responding until the menu opens. Leave it alone and it goes on. A long campaign can take 4 GB of memory for itself. If the game freezes in play, close other large programs first.
 
 ## What is in it
 
@@ -69,6 +73,10 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 - **A world that answers.** More than 5,400 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
 - **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## Version 2.1
+
+Version 2.1 gathers everything that was added to 2.0 from 16 to 22 December. It is listed below by day.
 
 ## Added to 2.0 on 22 December
 
