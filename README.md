@@ -74,8 +74,24 @@ If the main menu shows the title "Final Light of the West" at the top left, the 
 
 A game in progress takes all of these.
 
-- **Commanders decide battles.** The better commander's edge is four times what it was. At a gap of 5, 10 and 15 his men gain 100, 200 and 400% in damage and defence, and half as much in morale attack. The outmatched man's troops are 40, 60 and 75% easier to break, and hit 25, 50 and 75% less hard. The good moments of a battle are four times stronger as well, and the bad ones about twice as bad.
-- **Fear and disorder together.** An army that is both shaken and in disorder now breaks. Either one is enough to break the army of a commander who is outmatched by 10 or more.
+Added in the evening. An event that a running game has already used up does not come back.
+
+- **The outmatched commander's full price.** The penalties have been raised as the gains were. At a gap of 5, 10 and 15 the weaker man's army strikes 40, 80 and 85% less hard and loses 40, 55 and 65% of its defence. Its morale defence falls by 60, 80 and 90%. If it is also shaken or in disorder it breaks at once, at any gap of 5 or more. A coward, or a man marching through a sick country, takes a lighter mark because he carries part of it already.
+- **The vassal's seat.** Fifty-six new scenes for counts, dukes and vassal kings. A liege may ask for a son, and the boy goes to live at his court. He comes home grown, or becomes a hostage if his father rebels. Boundary stones move, two heirs want the same oath, and a king across the border offers gold for a man and his land. Five new decisions go with them.
+- **Who pays the tribute.** After the ditch the Hephthalites were paying Persia, when Persia should have paid them. Eight other tributes ran the wrong way as well, among them those of Iberia, Lazica and the Goths of Spain. All nine are put right, and refusing the Hephthalites now ends what is owed. In a game where it went wrong an envoy comes within the year, and the Shah may pay or refuse.
+- **Events that never came.** About ninety events could be used up without being shown, because they needed a son, a wife or a steward whom the ruler did not have. They now wait until they can open. Some twenty-five events and answers spoke to a ruler who might no longer exist. These wait for him, or are not offered.
+- **The named Caesar.** An emperor could name Belisarius or Maurice his heir, and nothing came of it when the next emperor was a player. The man now comes to the palace for an answer. Taking his sword from him may mean war.
+- **The prince of Persia.** Arming the Sasanian prince against the caliph cost 200 gold and could bring no war at all. The war now begins, for the crown of Persia or for the greatest title the caliph holds there.
+- **Societies that last.** The Academy, the Blues, the Greens, the Ascetics, the Magi and the Filid shrank to a member or none within fifty years. They now take in new members, and are founded again if they fail.
+- **Each thing in its century.** The base game's magical cults are off by default in a new game, and a game rule turns them on. The Benedictines open in 529 and the Dominicans in 1216. Merchant republics wait for 697 at Venice and 839 elsewhere. Twenty-three of HIP's decisions wait for the century they belong to.
+- **The base game's events in 476.** More than two hundred texts named things the age did not know, such as tournaments, stained glass and Becket's tomb. They now speak of what stood there at the time. The Robin Hood events are closed.
+- **Three forms of rule.** HIP's tribal, city and temple forms are now the Tribal Lordship, the City Council and the Temple Lordship. The last has a new seal.
+- **Promises kept.** The Army Paid in Full now comes when a heavy debt to the soldiers is cleared. A Western empire that keeps its paid army no longer drifts toward land held for service.
+
+Added earlier that day.
+
+- **Commanders decide battles.** The better commander's edge is four times what it was. At a gap of 5, 10 and 15 his men gain 100, 200 and 400% in damage and defence, and half as much in morale attack. The outmatched man's losses are given above. The good moments of a battle are four times stronger as well, and fear and disorder weigh more heavily than before.
+- **Fear and disorder together.** An army that is both shaken and in disorder now breaks. Either one is enough to break the army of a commander who is outmatched by 5 or more.
 - **The marshal's siege.** When a lord stays at home, his marshal answers for the siege. His skill is weighed against the place, and he makes the choices. A lord who leads in person answers for it himself, and so does a player who is the marshal or commands on the spot. The lord hears by letter whether a fallen town was sacked, spared or ransomed, and the gold is his.
 - **Deeds that are already a name.** A ruler who has the trait earns no further deeds toward it. A deed can still undo one of the opposite kind.
 - **Where the emperor lives.** HIP's decision to move the capital to Rome is closed. An emperor of the whole empire may choose his seat from as many as ten cities, among them Rome, Constantinople, Ravenna, Antioch and Carthage. It costs 400 gold and adds 5 to the Burden of Rule, and it may be done once in ten years.
