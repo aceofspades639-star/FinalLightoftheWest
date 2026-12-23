@@ -78,6 +78,21 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 
 Version 2.1 gathers everything that was added to 2.0 from 16 to 22 December. It is listed below by day.
 
+## Added to 2.1 on 22 December
+
+A game in progress takes all of this. The weighing of 628 is left out of a game that has already seen the caliphate.
+
+- **The generation of 500.** Fifty-four new scenes and four decisions for the years when nobody at the table remembers an emperor in the West. By the old count the world is nearly six thousand years old, and some expect its end. A founder's son sits among his father's companions, kinswomen write home from foreign courts, and brothers divide a kingdom.
+- **Each matter in its own year.** Some 475 events of the sixth to the ninth century all waited for the same four years, 530, 600, 700 and 800. Each now has a year of its own, close to the date in the sources. No decade between 530 and 900 is left without one.
+- **The road not taken.** Ninety-two new scenes and two decisions for turning points that nearly went another way. A turning point now happens as it did, or almost as it did, or a different and sensible history takes its place.
+- **The emperor in Syracuse.** An emperor may move his capital to Sicily, by event or by decision. The island pays for the court and may come to hate it. Constantinople may crown an emperor of its own, and then there is war, or there are two Romes again.
+- **The war that never came.** Where the great war of 602 does not break out, Rome and Persia renew their old peace. The caliphate finds both roads north shut, and looks to the sea, to Yemen and to Abyssinia.
+- **The Danube line.** Maurice's Armenians may settle the river, and Slavs may ask to be let in as federates. A king of the Franks may march on Constantinople with the Lombards and the Gepids. Krum may build his five thousand wagons, and Moravia may have a king.
+- **Kings who kept their crowns.** A king of the Franks may leave the whole realm to one heir, which changes the law of succession, or do away with the mayor of the palace. Goths may keep the Arian creed after 600, and Spain may hold in 711.
+- **The islands.** Britons may take York, a Danish king may sit in Winchester, and the Goths may take the emperor's general at his word and sail for Britain. There are scenes as well for a Britain that never fell.
+- **The other heirs.** A Roman of the emperor's house may marry the last of the Amals and end the Gothic war. A son of the Shah may become a Christian, a second caliph may rule at Mecca, and a caliph may name an heir from Ali's line.
+- **Causes before dates.** The war of 602 came on time in nearly every game, because the revolt of 484 still counted as its cause. A civil war now counts for twenty years. In 628 the crowns, the armies and the frontiers of both empires are weighed, and an empire that stands firm is spared the caliphate's conquest until it breaks. Paying the Arabs of the frontier helps it to stand.
+
 ## Added to 2.0 on 22 December
 
 A game in progress takes all of these.
