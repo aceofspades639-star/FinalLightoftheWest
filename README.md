@@ -47,7 +47,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
 4. Start the game. In the launcher, tick **HIP - Historical Immersion Project** and **Final Light of the West**. Tick **Final Light of the West Music** as well if you want the music. It is optional.
-5. Start a **new game**. Saves from versions before 2.0 will not work.
+5. Start a **new game**. A game begun before 18 December 2026 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
 
@@ -65,18 +65,34 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
   - *Persia, Armenia and the East:* Eranshahr, Nakharar Principality, Tributary Overlordship, Mountain Kingdom, Oasis Kingdom.
   - *Arabia and Africa:* Phylarchate, Sanctuary City, Clan Confederacy, Rule of the Amghar, Kingship of the Kaya Maghan.
   - *The north and the steppe:* Clientship Kingship, Forest Chieftaincy, Steppe Khaganate.
-- **Faiths.** Thirty faiths with their own rules, holy sites and events, including the Samaritans and the old religions of the Basques, the Circassians and the Horn of Africa.
+- **Faiths.** Twenty-eight stand on the map of 476. Ten were made for the mod, each with five holy sites, its own rules and its events, among them the old religions of the Basques, the Circassians and the Horn of Africa.
 - **Peoples.** A battle tactic for every people, customs as decisions, and sworn bands in place of holy orders.
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 5,400 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
-- **Ruling.** The Burden of Rule, legitimacy, army pay, dread, imperial decay, monuments and societies. Each stands on the ruler's page as a modifier with its number.
-- **The Ages of the World.** Thirteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+- **A world that answers.** More than 5,600 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
+- **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
 ## Version 2.1
 
-Version 2.1 gathers everything that was added to 2.0 from 16 to 22 December. It is listed below by day.
+Version 2.1 gathers everything that was added to 2.0 from 16 to 23 December. It is listed below by day.
+
+## Added to 2.1 on the evening of 23 December
+
+A game in progress takes all of this. Vassals lose the wrong mark at the turn of the year.
+
+- **Answers say what they do.** Some 2,500 answers and decisions did something and showed nothing under the cursor. Each now lists its effects. Where the outcome is a matter of luck, the odds are given.
+- **Weddings are weddings.** In some twenty events the ruler or his child was married in words only. Amalaberga, Egilona, the khagan's daughter and the rest now come to court. If nobody in the family is free to marry, the answer says so.
+- **Calls to arms.** Seven answers called out the host and began no war. They now begin one or join it. The march to Toledo and the Scots' move to the east now move the capital.
+- **The Church of Rome.** Nearly eighty events and decisions of the western Church asked for a faith that does not exist before the schism. A third could never open, and the others opened only for Arians and the Irish. Every Chalcedonian ruler of the West can now meet them. The game also made each new pope of that faith, and he is now of the same Church as his kings.
+- **Roads that were shut.** Nine scenes of Carantania and Pomerania and the birth of the Bavarians waited for lands that no kingdom holds by law in this age. Tibet waited for a people beyond the edge of the map, and the oasis kings for a Chinese prince upon it. All of them are open.
+- **The steppe and the desert.** Eleven events of the steppe, Kinda and the Moors waited for titles that the game strikes out in the first months. They now go to whoever rules there.
+- **The right of a vassal.** A vassal's Legitimacy was counted from nothing, so most vassals were marked as usurpers within a year. It now begins at 50, as a free ruler's does.
+- **Band and land.** A war-band king who holds eight Roman counties is asked what he is king of. Until now hardly anyone came to a Patrimonial or a Ducal Kingdom.
+- **Africa and Isauria.** There are two decisions and twelve scenes more for the emperor of Africa and the king of Isauria. They are about the corn fleet, the circus and the guests in the mountain forts.
+- **The kin an answer names.** An answer that sends a son, a wife or a brother is offered to a ruler who has one. A foreign guardian is offered while the heir is a child.
+- **Ceylon.** Six events and six decisions for the kings of Ceylon are gone. The island is not on HIP's map, so nobody could have met them.
 
 ## Added to 2.1 on 23 December
 
@@ -342,7 +358,7 @@ Start a new game for these.
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Most of what is new since 1.3 has been load-tested and checked by script, and only part of it played through. Of 1.9, the Caliphate's rise, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play. The later centuries have not. What is new in 2.0 has been load-tested and checked by script, and none of it has yet been played through. The same holds for what was added on 16 December.
+- Expect rough edges, and please report what you find. Every event and decision is checked by script, and each release is loaded before it goes out. In play the mod is best known from 476 to about 520. The rise of the Caliphate, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play as well. Most of the later centuries has only been checked by script.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH, EMF and ARKO Armoiries). Other HIP combinations are not supported.
