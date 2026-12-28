@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.2.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.2.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.3.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.3.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -67,6 +67,7 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
   - *Arabia and Africa:* Phylarchate, Sanctuary City, Clan Confederacy, Rule of the Amghar, Kingship of the Kaya Maghan.
   - *The north and the steppe:* Clientship Kingship, Forest Chieftaincy, Steppe Khaganate.
 - **Faiths.** Twenty-eight stand on the map of 476. Ten were made for the mod, each with five holy sites, its own rules and its events, among them the old religions of the Basques, the Circassians and the Horn of Africa.
+- **Shields.** Every duchy, kingdom and empire bears a shield of its age, more than 900 in all. Roman lands have the regiments of the Notitia Dignitatum. The others have what was found on their brooches, coins, seals and carved stones. `SHIELDS.txt` lists them with the reason for each.
 - **Peoples.** A battle tactic for every people, customs as decisions, and sworn bands in place of holy orders.
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
@@ -74,6 +75,17 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.3
+
+Version 2.2.3 of 28 December 2026. The shields appear in a game begun on 2.2 or later. The names and numbers of rulers need a new one. This build was loaded to the main menu before it went out. The shields have not been seen in play yet, so please report any that looks wrong.
+
+- **Shields of the age.** Every duchy, kingdom and empire bears a shield of its own time in place of the medieval arms of HIP, 909 in all. So do the ten counties that this mod put on the map. The file `SHIELDS.txt` in the mod tells what each one shows, and why.
+- **The Roman lands.** They carry the painted shields of the Notitia Dignitatum, the Empire's own list of its regiments. Stobi has the Lanciarii Stobenses, and Metz the Prima Flavia Metis. Where no regiment fits, a land has the badge of a legion or a design from the coins of its cities.
+- **The other peoples.** Their shields are taken from brooches, coins, seals, carved stones and pictures on rock. Francia's axe has given way to three bees from the grave of King Childeric. Where nothing is known of a people's signs, the shield shows an animal or a thing of the country.
+- **The Empire united.** It has a golden eagle, on the red of the West and the purple of the East. The West keeps its red banner with the letters SPQR, and the East its chi-rho.
+- **Lands under pagan rulers.** The game sets a pagan's shield in a round frame, which used to cut off the edges of the picture. All of it fits inside now. In 641 the Slavs show shields of their own in twelve Roman provinces, and a Hellenic ruler there keeps the Roman ones. Arms that an event gives, such as those of Iran under the White Huns, now stay with the founder's heirs.
+- **The numbers of rulers.** Version 2.2.2 counted the leaders of the Senate as if they were kings, so the next one could be Marcus XII. They have no numbers now. The kings of Sindh and the exilarchs are counted by their names, and no longer by the titles Rai and Mar.
 
 ## New in 2.2.2
 
