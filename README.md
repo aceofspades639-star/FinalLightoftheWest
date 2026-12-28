@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.1.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.1.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.2.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.2.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -74,6 +74,16 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.2
+
+Version 2.2.2 of 28 December 2026. Start a new game for these changes. A game begun on version 2.2 or 2.2.1 goes on without most of them. This build has passed the script checks. It was not started in the game before it went out, so please report what you find.
+
+- **Constans II.** He stood on the opening screen of 641 as "Konstas" of the house "Herakleidon". He is Constans II of the Heraclian house now, and his shield bears the cross on steps from his family's gold coins.
+- **Rulers have their numbers.** Some 170 empires, kingdoms and duchies have their former rulers again, the emperors from Augustus on, and each title's page lists them. The game counts a ruler's number from that list. So Yazdegerd is the third of his name, Clovis of Neustria the second, and the pope of 641 the fourth John.
+- **Known names.** The opening screen of 476 spoke of Theodoric, Geiseric and Zeno, but the game had them as Þiudareiks, Genseric and Zenon. They bear the same names in both places now.
+- **The banner of the East.** The crowned eagle with two heads came centuries later. In its place stands the chi-rho between alpha and omega, gold on purple.
+- **The opening screen.** The list of a ruler's vassals was headed "Dux". It says "Our Vassals" again.
 
 ## New in 2.2.1
 
