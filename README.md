@@ -42,12 +42,12 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.1.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.1.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
 4. Start the game. In the launcher, tick **HIP - Historical Immersion Project** and **Final Light of the West**. Tick **Final Light of the West Music** as well if you want the music. It is optional.
-5. Start a **new game**. A game begun before 27 December 2026 will not work.
+5. Start a **new game**. A game begun before version 2.2 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
 
@@ -75,9 +75,25 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
 
+## New in 2.2.1
+
+Version 2.2.1 of 28 December 2026. Start a new game in 641 for these changes. A game begun on version 2.2 goes on, but it keeps its old steppe and its old characters. This build was loaded to the main menu before it went out. The year 641 has hardly been played, so please report what you find.
+
+- **The steppe of 641.** The Avars, Great Bulgaria, the Khazars and the Western Turks are khaganates now, with their clans. They had come out as tribal lords, and the khagan of the Turks as a lord of castles.
+- **The Western Turks.** Their khagan rules the steppe from the Ili to the lower Ural. On the Oxus the yabghu of Tokharistan serves him, and the lords of Balkh, Khuttal and Badakhshan serve the yabghu.
+- **Subjects of the steppe.** The Slavs, Gepids and Romans of the Danube live under chiefs of their own, as subjects of the Avars. The Magyars under the Ural have a chief of their own people. Two forest realms on the Volga are nomads no longer.
+- **Constans II.** He is Lamp-bright, Map-minded, Set Apart and Quicksilver.
+- **The people of 641.** A hundred kings, queens and captains have the character that Bede, Fredegar, Paul the Deacon, Sebeos and the Arab historians give them. The game had rolled it by lot. Oswald came out slothful, and Harsha a poor soldier.
+- **Reigns.** Harsha has ruled since 606 and Penda since 626, and their vassals know it. Every ruler of 641 had counted as new on the throne.
+- **Old crowns.** Penda, Oswald, Umar and six others were named "the Founder" within a year, though their realms were old. That has stopped.
+- **Britain.** Angeln has stood empty for a century, so it sends the English kings no more settlers. The Britons have given up waiting for the legions.
+- **The Lombards.** Their dukes choose the king again.
+- **Persia.** The Shah is no longer asked about the silk caravan of 568.
+- **In 476.** Vahan of Armenia, Theodoric Strabo and the empress Verina have the character of the sources too.
+
 ## New in 2.2
 
-Version 2.2 of 27 December 2026. Start a new game for this version, because the map has changed. The start of 641 is new. It has been checked by script and nobody has played it yet, so please report what you find.
+Version 2.2 of 27 December 2026. Start a new game for this version, because the map has changed.
 
 - **A second start.** You can now begin on 10 November 641. Constans is eleven years old, and Alexandria was signed away to the Arabs two days ago. Umar is caliph. Yazdegerd is losing Persia. The Lombards, the Goths, Mercia, Great Bulgaria and Harsha's India have their kings of that year.
 - **The world of 641.** All 1,715 counties have the lords, peoples, faiths and names of the time. Seven crowns were made for it, among them Neustria, Austrasia and the kingdom of Samo.
@@ -380,7 +396,7 @@ Start a new game for these.
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Every event and decision is checked by script. In play the mod is best known from 476 to about 520. The rise of the Caliphate, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play as well. Most of the later centuries has only been checked by script. The start of 641 is new, and nobody has played it yet.
+- Expect rough edges, and please report what you find. Every event and decision is checked by script. In play the mod is best known from 476 to about 520. The rise of the Caliphate, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play as well. Most of the later centuries has only been checked by script. The start of 641 is new and has hardly been played.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH, EMF and ARKO Armoiries). Other HIP combinations are not supported.
