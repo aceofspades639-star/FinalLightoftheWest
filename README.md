@@ -1,6 +1,6 @@
 # Final Light of the West
 
-A total conversion for Crusader Kings II based around late Antiquity. There is only one start date as of now:  2 February 476
+A total conversion for Crusader Kings II based around late Antiquity. There are two start dates: 2 February 476 and 10 November 641.
 ## Credits
 
 This mod stands on the work of two other projects and could not exist without them.
@@ -42,12 +42,12 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.1.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.1.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
 4. Start the game. In the launcher, tick **HIP - Historical Immersion Project** and **Final Light of the West**. Tick **Final Light of the West Music** as well if you want the music. It is optional.
-5. Start a **new game**. A game begun before 18 December 2026 will not work.
+5. Start a **new game**. A game begun before 27 December 2026 will not work.
 
 If the main menu shows the title "Final Light of the West" at the top left, the mod has loaded.
 
@@ -58,6 +58,7 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 ## What is in it
 
 - **The world of 476.** Rulers, realms, cultures and faiths across the whole map, with period names for places, realms and families.
+- **The world of 641.** A second start, two days after Alexandria was signed away to the Arabs, with Constans II, Umar, Yazdegerd III and every lesser lord of that year. It has scenes, chains and decisions of its own.
 - **The fall of the West.** The federates' demand, Odoacer, Nepos in Dalmatia, and a moment of destiny for some twenty rulers and peoples, with wars of reconquest and migration.
 - **Governments and laws.** Twenty-three new forms of rule beside the Roman imperial government, each with its own laws, obligations and ways of paying an army:
   - *The Roman world:* Imperial Service, Military Command, Senatorial Lordship, Episcopal Lordship, Successor Kingship.
@@ -70,9 +71,30 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
 - **Feudal tenure.** From the year 700 a Germanic kingdom can accept, step by step, the customs that made feudalism, and in the end proclaim itself feudal.
-- **A world that answers.** More than 5,600 written events and 1,880 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
+- **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2
+
+Version 2.2 of 27 December 2026. Start a new game for this version, because the map has changed. The start of 641 is new. It has been checked by script and nobody has played it yet, so please report what you find.
+
+- **A second start.** You can now begin on 10 November 641. Constans is eleven years old, and Alexandria was signed away to the Arabs two days ago. Umar is caliph. Yazdegerd is losing Persia. The Lombards, the Goths, Mercia, Great Bulgaria and Harsha's India have their kings of that year.
+- **The world of 641.** All 1,715 counties have the lords, peoples, faiths and names of the time. Seven crowns were made for it, among them Neustria, Austrasia and the kingdom of Samo.
+- **What happens there.** Some 140 new scenes belong to that start, most of them in chains. They follow Umar and the men who came after him, the Shah's flight, Constans and his brother, the oath of the Croats and Samo's sons. Others follow Penda at the Winwaed, Javanshir of Albania, Harsha without an heir and Kucha under siege.
+- **Acts of the time.** Nineteen decisions are new, from the roll of the fighters to the Farmer's Law. The laws of Justinian and other acts of an older world are not offered in 641. That is 79 decisions in all.
+- **The court at Syracuse.** An emperor who has sailed west has six decisions there and ten new scenes. He can make Syracuse the royal city, send for the Senate and raise the soldiers of the island. He can cross into Italy, spend twelve days in Rome, or take the court home again.
+- **Legates.** Each sworn legion now has a legate whom you choose. He has a name and an opinion of you, and he can be lost. When a vassal rises for the throne, an angry legate takes his legion over to him.
+- **Sworn legions.** A legion now has 5,000 men and costs 500 gold to raise. It takes in up to 100 recruits a month and costs about 11 gold a month when full. It serves for five years before it can be sent home.
+- **Who may raise one.** The East has the right from the first day and keeps it while it holds 180 counties. The West gains it with 110. Whoever falls below loses it until the land is won back.
+- **Where the legions went.** A clean-up script sent paid legions home in time of peace and told nobody. Lost legions also stayed on the rolls and blocked new ones. Both faults are mended, and you are told when a legion is lost.
+- **Nisibis is Persian.** Rome gave the city up in 363, and the land of Bezabde with it. Both now stand under Persia in 476. So does Taron, which fell to Persia when Armenia was divided.
+- **The law of that frontier.** Mosul, Nineveh and Arbela counted as Roman land by law, so Constantinople swallowed them within twenty years. They now belong to Arbayistan and Adiabene.
+- **A letter about Nisibis.** An emperor who asks for the city in writing now gets an answer. The Shah may refuse, name a price or give it back. A king in flight who promises land for an army now hands it over.
+- **The Arabian desert.** Eight counties are new: Sergiopolis, the Strata, Namara, Sirhan, Hatra, Samawa, Udhayb and Dhi Qar. They belong to the Arabs of Rome, of Hira and of Persia. The quarrel over the Strata now decides who holds it.
+- **Rhine and Danube.** Sixteen counties lay across the two rivers that had been Rome's frontier. Each now ends at the water. Contra Aquincum and Lopodunum are new.
+- **Roman law is for Romans.** The kings of Georgia and Lazica were offered Justinian's laws, and caliphs could ask for an emperor's diploma. Some 170 decisions now ask for a Roman, or for an officer of the emperor.
+- **Words made good.** A Lombard king who orders the cities of the western coast taken now goes to war for Genoa. A player who governs Syria is asked before he fights his caliph.
 
 ## Version 2.1
 
@@ -358,7 +380,7 @@ Start a new game for these.
 
 ## Known limits
 
-- Expect rough edges, and please report what you find. Every event and decision is checked by script, and each release is loaded before it goes out. In play the mod is best known from 476 to about 520. The rise of the Caliphate, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play as well. Most of the later centuries has only been checked by script.
+- Expect rough edges, and please report what you find. Every event and decision is checked by script. In play the mod is best known from 476 to about 520. The rise of the Caliphate, the Ages, the Rouran and Türk khaganates and Odoacer's chest have been seen in play as well. Most of the later centuries has only been checked by script. The start of 641 is new, and nobody has played it yet.
 - Many names and details rest on thin historical evidence. 
 - Some regions far from the Roman world may carry inaccurate province names.
 - The mod is built with one HIP setup (SWMH, EMF and ARKO Armoiries). Other HIP combinations are not supported.
