@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.3.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.3.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.4.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.4.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -67,7 +67,7 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
   - *Arabia and Africa:* Phylarchate, Sanctuary City, Clan Confederacy, Rule of the Amghar, Kingship of the Kaya Maghan.
   - *The north and the steppe:* Clientship Kingship, Forest Chieftaincy, Steppe Khaganate.
 - **Faiths.** Twenty-eight stand on the map of 476. Ten were made for the mod, each with five holy sites, its own rules and its events, among them the old religions of the Basques, the Circassians and the Horn of Africa.
-- **Shields.** Every duchy, kingdom and empire bears a shield of its age, more than 900 in all. Roman lands have the regiments of the Notitia Dignitatum. The others have what was found on their brooches, coins, seals and carved stones. `SHIELDS.txt` lists them with the reason for each.
+- **Shields.** Every county, duchy, kingdom and empire bears a shield of its age, except the empires of China. Roman provinces have the regiments of the Notitia Dignitatum, and cities the badges of their coins. The others have what was found on their brooches, coins, seals and carved stones. `SHIELDS.txt` lists them with the reason for each.
 - **Peoples.** A battle tactic for every people, customs as decisions, and sworn bands in place of holy orders.
 - **Crowns made in play.** Thirty-four realms are founded or remade by events and decisions, from Gothia and the Imperium Francorum to Wessex and the Kingdom of Egypt. Six arrive with peoples from outside and belong to the computer. The other twenty-eight are open to a human ruler and the computer alike.
 - **The Franks and the steppe.** Uniting the Franks as Francia, Clovis's road from Soissons to the baptism, an imperial coronation at Rome, the coming of the Avars, and steppe peoples driven west on to their neighbours.
@@ -75,6 +75,16 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.4
+
+Version 2.2.4 of 30 December 2026. The shields appear in games begun on 2.2 or later. This build was loaded to the main menu before it went out, and the game took in the new arms. The counties' shields have not been seen in play yet, so please report any that looks wrong.
+
+- **Shields for the counties.** All 1,705 counties that still bore the medieval arms of HIP have a shield of their own age. Most cities of the old world carry the badge they put on their coins. Athens has the owl, Ephesus the bee, and Rome the she-wolf with the twins.
+- **Finds, tales and beasts.** Other counties show what was found in their soil, a workshop named in the Notitia, or a tale told of the place. Consentia has the sword of Alaric beneath its river. Where nothing is known, the shield shows a beast or a plant of the country.
+- **The realms left out.** Version 2.2.3 said that every duchy, kingdom and empire had a new shield. That was wrong, for 629 titles still had old arms. Now 601 of them are done, among them Syria, Palaestina, Creta, the warbands and the orders. The dynasties of China keep their characters.
+- **Under pagan rulers.** The new shields also appear in the round frame that the game gives a pagan. About 300 titles that seldom appear in play still get arms made up by the game there.
+- **The list.** `SHIELDS.txt` in the mod names every land with its shield and the reason for it.
 
 ## New in 2.2.3
 
