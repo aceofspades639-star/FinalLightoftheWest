@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.4.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.4.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.5.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.5.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -75,6 +75,15 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.5
+
+Version 2.2.5 of 30 December 2026. The new icons appear in games already begun on 2.2 or later, and in new ones. This build was loaded to the main menu before it went out. The icons have not been seen in play yet, so please report any that is hard to read.
+
+- **Seals of faith and rule.** All 76 faiths and all 41 forms of rule have new seals in struck metal, to match the shields. All but the Sanctuary City keep the colour of their ground, and most faiths keep their sign. A reformed faith still has a gold rim.
+- **New signs for some forms of rule.** Military Command has the eagle of the legion. The Dual Kingdom has two clasped hands, and the Conciliar Kingdom a crown of the kind that hung before the altar.
+- **The traits.** All 110 traits of the mod have new icons in the same metal, taken from things of the age. A silver-tongued man has a bee for his honeyed words, and a curious one the Roman dodecahedron that nobody can explain. The six ranks of wits are still a sun that climbs from before dawn to noon.
+- **Made for small sizes.** The game shows these icons at 20 to 73 pixels. Each has a cut of its own for the smallest sizes, with a larger figure and a stronger outline.
 
 ## New in 2.2.4
 
