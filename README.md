@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.5.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.5.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.6.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.6.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -75,6 +75,14 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.6
+
+Version 2.2.6 of 31 December 2026. The fix works in games already begun on 2.2 or later. A revolt that is already running is found within a year. A vassal lost before this version stays independent. This build was loaded to the main menu before it went out. The fix has not been seen in play yet.
+
+- **Fixed: vassals lost in a revolt.** When a rebel leader died before his revolt was over, a vassal on his side who was not fighting could drop out. He became independent and stayed so after the revolt had ended. Now he goes back to his liege once he is at peace.
+- **If you are the liege.** A letter tells you of such a vassal, and you may take him back or let him go. Wars for independence are left as they were.
+- **Good to know.** The red warning when you declare war on a rebel comes from the game and is true. Your war ends when his revolt ends, and his liege's armies are hostile to you until then.
 
 ## New in 2.2.5
 
