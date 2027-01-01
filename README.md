@@ -42,7 +42,7 @@ One rule is ours and safe to change: **Grievance and Dread**.
 ## Install
 
 1. Install HIP first, following the instructions on its page on the Paradox Forum.
-2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.6.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.6.zip` from the same release.
+2. From the [latest release](https://github.com/aceofspades639-star/FinalLightoftheWest/releases/latest), download `FinalLightOfTheWest_2.2.7.zip` (the mod). For the optional music, download `FinalLightOfTheWestMusic_2.2.7.zip` from the same release.
 3. Unzip each one into `Documents\Paradox Interactive\Crusader Kings II\mod`. With the music you should end up with two folders and two `.mod` files beside HIP's:
    - `FinalLightOfTheWest` and `FinalLightOfTheWest.mod`
    - `FinalLightOfTheWestMusic` and `FinalLightOfTheWestMusic.mod`
@@ -75,6 +75,16 @@ Loading takes a minute or two, and longer when other programs are busy. Windows 
 - **A world that answers.** More than 5,800 written events and 1,910 decisions, most of the events raised by the state of the world and each leaving a mark that later events read. The army of Gaul may make an emperor at Soissons. A Frankish king may strike gold in his own name and take the purple. Justinian may come or not, and Italy pays for it either way.
 - **Ruling.** Legitimacy, the army's pay, dread, the Burden of Rule and the Weight of Empire each stand on the ruler's page as a modifier with its number. Imperial decay, monuments and societies come beside them.
 - **The Ages of the World.** Sixteen conditions of the world, from the West without an emperor to the Caliphate, the closed sea and the two emperors. Each is announced when it begins, changes what can happen while it lasts, and opens with a shock to legitimacy, pay, burden or dread.
+
+## New in 2.2.7
+
+Version 2.2.7 of 1 January 2027. The changes work in games already begun on 2.2 or later. A realm made before this version takes its colour within a year. This build was loaded to the main menu before it went out. The new colours and events have not been seen in play yet.
+
+- **A colour for every realm made in play.** Some realms were an old empire or kingdom under a new name, and the map kept the old colour. Now they have a crown and a colour of their own. They are the Parthian Empire, the Iran of the White Huns, Aksum and Himyar, and the Kingdom of Egypt crowned at Saint Mark. The Bulgars who were once Huns have one too. So does Great Bulgaria, when a great khagan founds it in this version or later.
+- **Two crowns in your list.** The new crown stands above the old title, and you hold both. They are made to stay together when the throne is inherited or won in war.
+- **Founders are told.** Eight realms were founded without an event for the ruler who did it. Parthia, the Iran of the White Huns, Gaul, the kingdom at Cologne, Tibet, Asturias, Alba and the restored Hunnic Empire each have one now.
+- **New decision: Restore Eranshahr.** A ruler of another house who comes to the throne of a restored Parthia may bring the old Persian empire back. He needs Ctesiphon, peace and 300 prestige. The Parthian houses will resent it for 20 years.
+- **A new kingdom comes first.** A king who founds Francia, Alba or another kingdom from our list now has it as his first title, so the map shows its colour.
 
 ## New in 2.2.6
 
